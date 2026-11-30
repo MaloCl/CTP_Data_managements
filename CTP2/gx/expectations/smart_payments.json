@@ -1,0 +1,98 @@
+{
+  "expectations": [
+    {
+      "id": "7cdae3e3-f8be-41aa-9028-7b108a05e444",
+      "kwargs": {
+        "column": "payment_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "a08f500b-ce54-4495-8db9-b2eeb06de22c",
+      "kwargs": {
+        "column": "payment_id"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_unique"
+    },
+    {
+      "id": "636e2e11-add9-4569-8e76-c2effaf955c2",
+      "kwargs": {
+        "column": "amount"
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_not_be_null"
+    },
+    {
+      "id": "513bb9e1-4bc5-4411-bc16-1e2dac5fc23e",
+      "kwargs": {
+        "column": "currency",
+        "value_set": [
+          "EUR"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_in_set"
+    },
+    {
+      "id": "8d05be00-3581-45ff-81f2-0bdcc4b40363",
+      "kwargs": {
+        "column": "method",
+        "value_set": [
+          "card",
+          "paypal",
+          "apple_pay",
+          "bank_transfer"
+        ]
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_in_set"
+    },
+    {
+      "id": "f2bbf911-b7f3-4264-9180-d529566e14f8",
+      "kwargs": {
+        "column": "amount",
+        "max_value": 2000.0,
+        "min_value": 0.01,
+        "mostly": 0.99
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_values_to_be_between"
+    },
+    {
+      "id": "8e0cbc1b-4b9e-4a3e-86ee-337f4044c0da",
+      "kwargs": {
+        "column": "amount",
+        "max_value": 300.0,
+        "min_value": 20.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_mean_to_be_between"
+    },
+    {
+      "id": "91080d71-d19b-478d-816e-e6d796155c50",
+      "kwargs": {
+        "column": "amount",
+        "max_value": 300.0,
+        "min_value": 15.0
+      },
+      "meta": {},
+      "severity": "critical",
+      "type": "expect_column_median_to_be_between"
+    }
+  ],
+  "id": "4eec9147-0f2c-4a85-b27d-16741dca9057",
+  "meta": {
+    "great_expectations_version": "1.25.0"
+  },
+  "name": "smart_payments",
+  "notes": null
+}

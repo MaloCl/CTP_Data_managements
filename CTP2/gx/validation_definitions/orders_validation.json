@@ -1,0 +1,22 @@
+{
+  "data": {
+    "asset": {
+      "id": "30c63303-0556-4baf-9375-7deadbbadbab",
+      "name": "orders"
+    },
+    "batch_definition": {
+      "id": "d12cf491-ae52-4c28-b260-0229d2749922",
+      "name": "all_orders"
+    },
+    "datasource": {
+      "id": "84e890a8-91b4-4057-a5de-f14d5af83d92",
+      "name": "shopfast"
+    }
+  },
+  "id": "7be781d9-f5c2-460d-b629-91eb9d5b62a5",
+  "name": "orders_validation",
+  "suite": {
+    "id": "2ed94d9d-f56c-4083-9afb-ca6b96d7bd38",
+    "name": "orders_suite"
+  }
+}

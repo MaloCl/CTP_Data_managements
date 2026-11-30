@@ -1,0 +1,18 @@
+{
+  "actions": [
+    {
+      "name": "docs",
+      "site_names": [],
+      "type": "update_data_docs"
+    }
+  ],
+  "id": "a687518a-eac3-4334-8559-42a95d457b6b",
+  "name": "orders_checkpoint",
+  "result_format": "SUMMARY",
+  "validation_definitions": [
+    {
+      "id": "7be781d9-f5c2-460d-b629-91eb9d5b62a5",
+      "name": "orders_validation"
+    }
+  ]
+}
