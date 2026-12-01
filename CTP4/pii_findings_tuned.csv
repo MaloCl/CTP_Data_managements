@@ -1,0 +1,473 @@
+ticket_id,column,entity,text,score
+30001,agent_notes,DATE_TIME,1949-05-28,0.85
+30002,message,PHONE_NUMBER,06 25 10 50 53,0.4
+30003,message,PERSON,Harro,0.85
+30003,message,PHONE_NUMBER,+49 672 240 299,0.4
+30004,message,IBAN_CODE,FR26 3000 4592 9476 7327 7882 899,1.0
+30004,message,PERSON,Marianne Bruneau,0.85
+30005,message,EMAIL_ADDRESS,ruperta.lumbreras@acme-corp.com,1.0
+30007,message,CREDIT_CARD,5132 7893 2879 2179,1.0
+30007,agent_notes,DATE_TIME,1987-03-15,0.85
+30008,message,EMAIL_ADDRESS,camille.fouquet@acme-corp.com,1.0
+30008,agent_notes,DATE_TIME,2000-06-25,0.85
+30010,message,IBAN_CODE,FR14 3000 4397 6709 1989 4006 068,1.0
+30010,message,PERSON,Manu Oliver,0.85
+30010,agent_notes,DATE_TIME,1989-05-11,0.85
+30011,message,PHONE_NUMBER,+33 6 38 22 31 16,0.4
+30011,agent_notes,DATE_TIME,1974-07-24,0.85
+30012,message,EMAIL_ADDRESS,sylvie.durand@acme-corp.com,1.0
+30013,message,LOCATION,Aurelia,0.85
+30013,message,PHONE_NUMBER,+34666395517,0.4
+30014,agent_notes,DATE_TIME,1979-01-14,0.85
+30015,message,PERSON,Vincent,0.85
+30015,message,PHONE_NUMBER,+33 6 86 40 79 05,0.4
+30015,agent_notes,DATE_TIME,1968-08-07,0.85
+30016,message,IBAN_CODE,FR12 3000 4908 9007 0199 2125 076,1.0
+30016,message,PERSON,Adèle Gay,0.85
+30017,message,EMAIL_ADDRESS,véronique.duval@acme-corp.com,1.0
+30020,message,IBAN_CODE,FR59 3000 4519 2564 2731 4527 283,1.0
+30020,message,PERSON,Christine Meyer,0.85
+30021,message,PERSON,Michelle,0.85
+30021,message,PHONE_NUMBER,+33 6 21 37 21 38,0.4
+30022,message,IBAN_CODE,FR84 3000 4968 5188 5431 6761 420,1.0
+30022,message,PERSON,Pierre Martineau,0.85
+30022,agent_notes,DATE_TIME,1946-06-18,0.85
+30023,message,IBAN_CODE,FR89 3000 4816 7410 8593 1487 007,1.0
+30024,message,PERSON,Ignatz,0.85
+30024,message,PHONE_NUMBER,+49 697 311 219,0.4
+30026,message,EMAIL_ADDRESS,emeline.doumont@acme-corp.com,1.0
+30027,message,EMAIL_ADDRESS,kunibert.schomber@acme-corp.com,1.0
+30027,agent_notes,DATE_TIME,1986-08-27,0.85
+30028,message,IBAN_CODE,FR34 3000 4046 7382 6435 1596 003,1.0
+30028,message,PERSON,Zoraida Patiño,0.85
+30030,message,PERSON,Chema,0.85
+30030,message,PHONE_NUMBER,+34687328077,0.4
+30032,message,PERSON,Sainte Édithnec,0.85
+30034,message,EMAIL_ADDRESS,rené.bouillon@acme-corp.com,1.0
+30036,message,EMAIL_ADDRESS,célina.henry@acme-corp.com,1.0
+30037,message,PERSON,Adélaïde,0.85
+30037,message,PHONE_NUMBER,0033632537657,0.4
+30038,message,IBAN_CODE,FR27 3000 4608 0861 5309 6142 775,1.0
+30038,message,PERSON,Luce Renaud,0.85
+30039,message,CREDIT_CARD,4970 8347 0174 6810,1.0
+30039,message,PHONE_NUMBER,4970 8347 0174 6810,0.4
+30040,message,EMAIL_ADDRESS,sébastien.pages@acme-corp.com,1.0
+30042,message,IBAN_CODE,FR57 3000 4927 7444 0405 7207 197,1.0
+30042,message,PERSON,Patrick Adam,0.85
+30044,agent_notes,DATE_TIME,1973-12-23,0.85
+30045,message,LOCATION,Fabienne,0.85
+30048,message,EMAIL_ADDRESS,nilda.pazos@acme-corp.com,1.0
+30049,message,EMAIL_ADDRESS,maurice.blondel@acme-corp.com,1.0
+30050,message,EMAIL_ADDRESS,tilman.mosemann@acme-corp.com,1.0
+30053,message,IBAN_CODE,FR13 3000 4301 0240 8575 2844 203,1.0
+30053,message,CREDIT_CARD,3000 4301 0240 8575,1.0
+30054,message,LOCATION,Charlotte,0.85
+30054,message,PHONE_NUMBER,06 67 04 62 26,0.4
+30055,message,PERSON,Alix,0.85
+30055,message,PHONE_NUMBER,0033630220502,0.4
+30056,message,EMAIL_ADDRESS,susanne.cousin@acme-corp.com,1.0
+30059,message,PERSON,rue Lopez,0.85
+30059,message,PERSON,95287 Poirier,0.85
+30061,message,PERSON,Valentine,0.85
+30061,message,PHONE_NUMBER,+33 6 75 63 98 36,0.4
+30063,message,IBAN_CODE,FR16 3000 4092 0452 0031 5012 613,1.0
+30063,message,PERSON,Christiane Grenier,0.85
+30064,message,CREDIT_CARD,5132 6100 3307 6668,1.0
+30065,message,IBAN_CODE,FR96 3000 4095 7388 3313 3569 425,1.0
+30066,message,EMAIL_ADDRESS,ruth.revilla@acme-corp.com,1.0
+30068,message,PERSON,Reina,0.85
+30068,message,PHONE_NUMBER,+34682307681,0.4
+30069,message,PERSON,Petros,0.85
+30069,message,PHONE_NUMBER,+49610173973,0.4
+30070,message,EMAIL_ADDRESS,emilia.abellán@acme-corp.com,1.0
+30075,message,EMAIL_ADDRESS,albert.leclercq@acme-corp.com,1.0
+30076,message,IBAN_CODE,FR79 3000 4884 6144 1083 5029 611,1.0
+30076,message,PERSON,Susan Allard,0.85
+30076,agent_notes,DATE_TIME,1971-12-14,0.85
+30079,message,IBAN_CODE,FR57 3000 4407 9001 4284 4440 152,1.0
+30079,message,PERSON,Guy Chauvet,0.85
+30079,agent_notes,DATE_TIME,1962-02-16,0.85
+30082,message,PERSON,Huet,0.85
+30082,message,PERSON,Saint Charles-la-Forêt,0.85
+30084,message,EMAIL_ADDRESS,maría.abella@acme-corp.com,1.0
+30086,message,EMAIL_ADDRESS,agathe.valette@acme-corp.com,1.0
+30087,message,PHONE_NUMBER,06 39 90 49 02,0.4
+30087,agent_notes,DATE_TIME,1963-10-01,0.85
+30088,message,PHONE_NUMBER,06 62 21 89 09,0.4
+30091,message,PHONE_NUMBER,+33 6 36 11 03 71,0.4
+30092,message,EMAIL_ADDRESS,stéphanie.vaillant@acme-corp.com,1.0
+30094,message,EMAIL_ADDRESS,david.mertens@acme-corp.com,1.0
+30094,agent_notes,DATE_TIME,1988-12-19,0.85
+30095,message,PERSON,Robertnec,0.85
+30096,message,PERSON,Aurélie Marques,0.85
+30097,message,EMAIL_ADDRESS,ortrun.rosemann@acme-corp.com,1.0
+30099,message,IBAN_CODE,FR30 3000 4993 5716 8485 0260 517,1.0
+30099,message,PERSON,Matthieu Gonzalez,0.85
+30100,message,PHONE_NUMBER,+34617912868,0.4
+30102,message,IBAN_CODE,FR84 3000 4322 9415 9215 1262 201,1.0
+30102,message,PERSON,Laurence Delannoy,0.85
+30103,message,PERSON,Myriam,0.85
+30103,message,PHONE_NUMBER,+49 615 366 377,0.4
+30106,message,IBAN_CODE,FR31 3000 4078 5023 5657 2659 887,1.0
+30106,message,CREDIT_CARD,3000 4078 5023 5657,1.0
+30106,message,PERSON,Alexandria Bouvier,0.85
+30108,message,PERSON,Saint Cécilenec,0.85
+30108,agent_notes,DATE_TIME,1990-04-25,0.85
+30109,message,IBAN_CODE,FR53 3000 4733 0760 9386 5157 065,1.0
+30109,message,PERSON,Noémi Morin,0.85
+30109,agent_notes,DATE_TIME,1991-02-01,0.85
+30110,message,IBAN_CODE,FR66 3000 4249 9320 4849 4102 253,1.0
+30110,message,PERSON,Harro Hermighausen,0.85
+30111,message,EMAIL_ADDRESS,maurice.gilbert@acme-corp.com,1.0
+30111,agent_notes,DATE_TIME,1999-02-11,0.85
+30112,message,PERSON,de Bonnin,0.85
+30113,agent_notes,DATE_TIME,1992-07-19,0.85
+30114,message,EMAIL_ADDRESS,birgitt.lindau@acme-corp.com,1.0
+30115,message,PHONE_NUMBER,+33 6 53 75 56 46,0.4
+30116,message,CREDIT_CARD,4539 6166 3049 4032,1.0
+30117,message,CREDIT_CARD,4970 6991 0237 4094,1.0
+30117,message,PHONE_NUMBER,4970 6991 0237 4094,0.4
+30119,message,PHONE_NUMBER,0033606335693,0.4
+30120,message,PHONE_NUMBER,+33 6 61 49 73 10,0.4
+30124,message,CREDIT_CARD,5132 4611 1393 0956,1.0
+30126,message,IBAN_CODE,FR95 3000 4487 1962 8016 5274 316,1.0
+30126,message,PERSON,Chantal Joubert,0.85
+30127,message,PERSON,Catherine,0.85
+30129,message,PERSON,Liliane,0.85
+30129,agent_notes,DATE_TIME,1963-08-23,0.85
+30130,message,EMAIL_ADDRESS,stéphane.charles@acme-corp.com,1.0
+30131,message,CREDIT_CARD,4539 7926 2243 9333,1.0
+30132,message,PERSON,Reynaldo,0.85
+30132,message,PHONE_NUMBER,+34 696 289 365,0.4
+30133,message,EMAIL_ADDRESS,georges.morin@acme-corp.com,1.0
+30134,message,PHONE_NUMBER,+33 6 99 55 27 17,0.4
+30135,message,LOCATION,Sacha,0.85
+30136,message,PERSON,Patrick,0.85
+30136,message,PHONE_NUMBER,+33 6 68 07 15 45,0.4
+30137,message,PERSON,Michelle,0.85
+30137,message,PHONE_NUMBER,+33 6 77 17 53 55,0.4
+30139,message,PHONE_NUMBER,+34692984257,0.4
+30140,message,PERSON,Jérôme,0.85
+30140,message,PHONE_NUMBER,+33 6 57 66 65 67,0.4
+30141,message,IBAN_CODE,FR02 3000 4207 7189 0751 4948 870,1.0
+30143,message,PERSON,Dijoux,0.85
+30144,message,PERSON,Valérie,0.85
+30144,message,PHONE_NUMBER,06 97 35 97 10,0.4
+30145,message,CREDIT_CARD,4970 6791 6011 0846,1.0
+30145,message,PHONE_NUMBER,4970 6791 6011 0846,0.4
+30145,agent_notes,DATE_TIME,2006-10-25,0.85
+30146,message,IBAN_CODE,FR07 3000 4312 4897 6668 2041 150,1.0
+30146,message,PERSON,Sacha Herman,0.85
+30148,message,IBAN_CODE,FR86 3000 4336 8385 4905 6838 162,1.0
+30148,message,PERSON,Magdalene Zorbach,0.85
+30149,message,EMAIL_ADDRESS,anne-sophie.peeters@acme-corp.com,1.0
+30149,agent_notes,DATE_TIME,1995-07-14,0.85
+30150,message,PERSON,Monique,0.85
+30150,message,PHONE_NUMBER,0033659782457,0.4
+30151,agent_notes,DATE_TIME,1982-10-25,0.85
+30152,message,PERSON,Julie,0.85
+30152,message,PHONE_NUMBER,06 99 93 47 68,0.4
+30153,message,EMAIL_ADDRESS,salomón.llopis@acme-corp.com,1.0
+30154,message,LOCATION,Margot,0.85
+30154,message,PHONE_NUMBER,06 18 77 34 77,0.4
+30155,agent_notes,DATE_TIME,1976-04-01,0.85
+30156,message,PHONE_NUMBER,06 12 26 91 66,0.4
+30157,message,PERSON,Roydan,0.85
+30158,message,PERSON,Inès,0.85
+30158,message,PHONE_NUMBER,+33 6 70 09 34 59,0.4
+30161,message,PERSON,Patricia,0.85
+30161,message,PHONE_NUMBER,06 21 68 93 63,0.4
+30163,message,EMAIL_ADDRESS,albert.leclercq@acme-corp.com,1.0
+30164,message,PHONE_NUMBER,+49 690 158 144,0.4
+30165,message,PHONE_NUMBER,06 15 34 33 24,0.4
+30165,agent_notes,DATE_TIME,2002-02-13,0.85
+30173,message,EMAIL_ADDRESS,maxi.benavent@acme-corp.com,1.0
+30173,agent_notes,DATE_TIME,1966-01-01,0.85
+30175,message,CREDIT_CARD,5132 8212 3789 9140,1.0
+30176,message,PERSON,Olivier Berger,0.85
+30176,message,LOCATION,Saint BernadetteVille,0.85
+30177,message,PERSON,Michèle,0.85
+30177,message,PHONE_NUMBER,06.07.55.36.66,0.4
+30178,message,IBAN_CODE,FR62 3000 4278 3999 6603 3041 102,1.0
+30178,message,PERSON,Candela Tejera,0.85
+30179,message,IBAN_CODE,FR57 3000 4090 6456 9907 5395 757,1.0
+30179,message,PERSON,Sophie Gomez,0.85
+30180,message,IBAN_CODE,FR20 3000 4326 4504 5546 2201 922,1.0
+30180,message,PERSON,Stéphane Charles,0.85
+30182,message,PHONE_NUMBER,+33 6 55 62 58 81,0.4
+30184,message,LOCATION,Stefania,0.85
+30184,message,PHONE_NUMBER,+49628327648,0.4
+30185,message,EMAIL_ADDRESS,inès.boyer@acme-corp.com,1.0
+30186,message,EMAIL_ADDRESS,eligia.rey@acme-corp.com,1.0
+30187,message,PERSON,06.83.44.04.96,0.85
+30187,message,PERSON,Suzanne,0.85
+30187,message,PHONE_NUMBER,06.83.44.04.96,0.4
+30188,message,IBAN_CODE,FR60 3000 4369 5770 3033 9783 473,1.0
+30188,message,PERSON,Anna Seco,0.85
+30189,message,PERSON,Dora,0.85
+30189,message,PHONE_NUMBER,+34 654 025 472,0.4
+30190,message,PERSON,Ciro,0.85
+30190,message,PHONE_NUMBER,+34660983584,0.4
+30191,message,PHONE_NUMBER,+33 6 24 45 10 76,0.4
+30192,message,CREDIT_CARD,4970 1527 5892 9001,1.0
+30192,agent_notes,DATE_TIME,1961-08-29,0.85
+30193,message,PERSON,Alexandre,0.85
+30193,message,PHONE_NUMBER,+33 6 33 53 31 06,0.4
+30196,message,LOCATION,Milagros,0.85
+30196,message,PHONE_NUMBER,+34688285031,0.4
+30198,agent_notes,DATE_TIME,1966-07-28,0.85
+30200,message,PERSON,Michel,0.85
+30200,message,PHONE_NUMBER,+33 6 50 62 29 23,0.4
+30201,message,PERSON,Salomón,0.85
+30201,message,PHONE_NUMBER,+34655699023,0.4
+30203,message,PHONE_NUMBER,+49637970581,0.4
+30203,agent_notes,DATE_TIME,1995-03-17,0.85
+30204,message,PERSON,de Hubert,0.85
+30204,agent_notes,DATE_TIME,1952-09-17,0.85
+30205,message,PERSON,Gerolf,0.85
+30205,message,PHONE_NUMBER,+49628703203,0.4
+30206,message,PERSON,Antoinette,0.85
+30206,message,PHONE_NUMBER,06 73 50 47 63,0.4
+30206,agent_notes,DATE_TIME,1949-06-04,0.85
+30207,message,CREDIT_CARD,5132 5400 9171 4522,1.0
+30208,message,IBAN_CODE,FR40 3000 4094 9360 4527 9384 869,1.0
+30208,message,PERSON,Delmas,0.85
+30209,message,PERSON,Michèle,0.85
+30209,message,PHONE_NUMBER,+33 6 23 28 83 77,0.4
+30209,agent_notes,DATE_TIME,1963-11-03,0.85
+30211,message,PHONE_NUMBER,+33 6 40 19 29 27,0.4
+30212,message,PERSON,Maurice Poirier,0.85
+30212,message,PERSON,Saint Emmanuelboeuf,0.85
+30213,message,IBAN_CODE,FR58 3000 4482 0507 4603 8179 494,1.0
+30213,message,PERSON,Élodie,0.85
+30213,agent_notes,DATE_TIME,1996-04-11,0.85
+30214,message,IBAN_CODE,FR58 3000 4966 1920 2021 9738 443,1.0
+30214,message,PERSON,Danielle Boucher,0.85
+30215,message,EMAIL_ADDRESS,charles.pierre@acme-corp.com,1.0
+30217,message,PERSON,Suzanne,0.85
+30217,message,PHONE_NUMBER,0033672233060,0.4
+30218,message,PHONE_NUMBER,+33 6 01 48 90 25,0.4
+30219,message,PERSON,Sainte Charles,0.85
+30220,message,PHONE_NUMBER,+33 6 19 65 56 98,0.4
+30221,message,EMAIL_ADDRESS,adrien.richard@acme-corp.com,1.0
+30223,message,IBAN_CODE,FR67 3000 4461 1590 5590 7113 360,1.0
+30223,message,PERSON,Monique Albert,0.85
+30224,message,PERSON,Susanne Potier,0.85
+30224,message,LOCATION,Maury-sur-Louis,0.85
+30229,message,PERSON,Matthieu,0.85
+30229,message,PHONE_NUMBER,+33 6 34 91 14 15,0.4
+30230,message,PERSON,rue Joseph,0.85
+30230,agent_notes,DATE_TIME,1987-01-23,0.85
+30231,message,PERSON,Noémi,0.85
+30231,message,PHONE_NUMBER,+33 6 65 81 73 90,0.4
+30232,message,CREDIT_CARD,4970 6079 0966 9095,1.0
+30232,message,PHONE_NUMBER,4970 6079 0966 9095,0.4
+30233,message,PERSON,Alexandrie,0.85
+30233,message,PHONE_NUMBER,+33 6 26 50 16 73,0.4
+30234,message,PERSON,Charles Le Roux,0.85
+30236,message,EMAIL_ADDRESS,trinidad.riquelme@acme-corp.com,1.0
+30237,message,EMAIL_ADDRESS,ismet.kusch@acme-corp.com,1.0
+30238,message,IBAN_CODE,FR49 3000 4094 6908 9343 9970 881,1.0
+30238,message,CREDIT_CARD,3000 4094 6908 9343,1.0
+30238,message,PERSON,Élodie Le Goff,0.85
+30239,message,PERSON,Théophile Delmas,0.85
+30239,message,PERSON,20122 Michaudboeuf,0.85
+30241,message,PERSON,Susan,0.85
+30241,message,PHONE_NUMBER,0033612847818,0.4
+30241,agent_notes,DATE_TIME,1971-12-14,0.85
+30242,message,EMAIL_ADDRESS,arthur.joseph@acme-corp.com,1.0
+30242,agent_notes,DATE_TIME,1978-01-13,0.85
+30244,message,CREDIT_CARD,4970 4656 9777 8184,1.0
+30244,message,PHONE_NUMBER,4970 4656 9777 8184,0.4
+30245,message,IBAN_CODE,FR51 3000 4983 3102 2098 9512 739,1.0
+30245,message,PERSON,Sophie Arnaud,0.85
+30246,agent_notes,DATE_TIME,1976-11-06,0.85
+30248,message,PHONE_NUMBER,+33 6 45 01 89 61,0.4
+30251,message,IBAN_CODE,FR53 3000 4788 1164 8013 1655 502,1.0
+30251,message,PERSON,Alfred Hamon,0.85
+30253,message,CREDIT_CARD,4970 1797 4054 2931,1.0
+30254,message,CREDIT_CARD,4539 2577 3564 3635,1.0
+30254,agent_notes,DATE_TIME,2006-05-23,0.85
+30255,message,PERSON,Vincent,0.85
+30256,message,IBAN_CODE,FR80 3000 4280 7431 7158 3675 674,1.0
+30256,message,PERSON,Danielle Ferreira,0.85
+30257,message,EMAIL_ADDRESS,colette.perrot@acme-corp.com,1.0
+30258,message,IBAN_CODE,FR94 3000 4414 8218 0813 5080 817,1.0
+30258,message,PERSON,Zeki Heuser,0.85
+30259,message,PERSON,Valerio,0.85
+30259,message,PHONE_NUMBER,+34617028140,0.4
+30260,message,PERSON,Maryse,0.85
+30260,message,PHONE_NUMBER,+33 6 75 95 79 47,0.4
+30261,message,PHONE_NUMBER,06 93 42 96 71,0.4
+30264,message,IBAN_CODE,FR08 3000 4650 7294 6635 3779 808,1.0
+30264,message,PERSON,Claire Allard,0.85
+30265,message,EMAIL_ADDRESS,hanno.gunpf@acme-corp.com,1.0
+30266,message,EMAIL_ADDRESS,esteban.varela@acme-corp.com,1.0
+30267,message,IBAN_CODE,FR26 3000 4362 8025 0046 8811 014,1.0
+30267,message,PERSON,François Monnier,0.85
+30268,message,IBAN_CODE,FR33 3000 4590 6736 3841 7843 727,1.0
+30268,message,PERSON,Camille Pascal,0.85
+30268,agent_notes,DATE_TIME,1968-11-29,0.85
+30270,message,EMAIL_ADDRESS,doris.meyer@acme-corp.com,1.0
+30271,message,IBAN_CODE,FR05 3000 4542 6187 5423 7752 766,1.0
+30271,message,PERSON,Isaac Zurita,0.85
+30272,message,PERSON,Susan Vincent,0.85
+30272,agent_notes,DATE_TIME,1951-11-28,0.85
+30273,message,CREDIT_CARD,5132 5975 1049 0498,1.0
+30275,message,PERSON,Marc Carpentier,0.85
+30276,message,EMAIL_ADDRESS,lucas.torres@acme-corp.com,1.0
+30276,agent_notes,DATE_TIME,1985-10-29,0.85
+30278,message,CREDIT_CARD,5132 4902 6730 4320,1.0
+30278,agent_notes,DATE_TIME,1982-11-10,0.85
+30280,message,EMAIL_ADDRESS,alex.texier@acme-corp.com,1.0
+30281,message,PERSON,Thomas,0.85
+30281,message,PHONE_NUMBER,06 03 17 31 09,0.4
+30281,agent_notes,DATE_TIME,1961-06-24,0.85
+30282,message,PHONE_NUMBER,+33 6 55 25 78 28,0.4
+30283,message,CREDIT_CARD,4970 1718 5133 7425,1.0
+30285,message,EMAIL_ADDRESS,régine.pirard@acme-corp.com,1.0
+30286,agent_notes,DATE_TIME,2000-09-27,0.85
+30287,message,PERSON,Cipriano,0.85
+30287,message,PHONE_NUMBER,+34 656 793 279,0.4
+30288,message,IBAN_CODE,FR57 3000 4936 1475 0425 2544 391,1.0
+30288,message,PERSON,Aline Salmon,0.85
+30290,message,PERSON,Christelle,0.85
+30290,message,PHONE_NUMBER,+33 6 51 02 87 67,0.4
+30291,message,PERSON,06.85.60.12.56,0.85
+30291,message,LOCATION,Charlotte,0.85
+30291,message,PHONE_NUMBER,06.85.60.12.56,0.4
+30292,message,PERSON,Margaret Roy,0.85
+30294,message,CREDIT_CARD,4970 2345 8889 2631,1.0
+30294,message,PHONE_NUMBER,4970 2345 8889 2631,0.4
+30295,message,LOCATION,Nuria,0.85
+30295,message,PHONE_NUMBER,+34616025298,0.4
+30295,agent_notes,DATE_TIME,1976-12-05,0.85
+30296,message,EMAIL_ADDRESS,victoire.traore@acme-corp.com,1.0
+30296,agent_notes,DATE_TIME,1962-06-17,0.85
+30297,message,EMAIL_ADDRESS,sabine.chauvin@acme-corp.com,1.0
+30299,message,CREDIT_CARD,4970 6627 7306 8981,1.0
+30299,message,PHONE_NUMBER,4970 6627 7306 8981,0.4
+30300,message,PERSON,Cindy,0.85
+30301,agent_notes,DATE_TIME,1970-07-06,0.85
+30302,message,EMAIL_ADDRESS,adélaïde.paul@acme-corp.com,1.0
+30303,message,PHONE_NUMBER,06 18 32 53 81,0.4
+30305,message,PERSON,Raymond,0.85
+30305,message,PHONE_NUMBER,+33 6 81 60 64 84,0.4
+30306,message,PHONE_NUMBER,+33 6 62 63 35 56,0.4
+30307,message,PERSON,Ciro,0.85
+30307,message,PHONE_NUMBER,+34660983584,0.4
+30307,agent_notes,DATE_TIME,1991-06-30,0.85
+30309,agent_notes,DATE_TIME,2006-02-21,0.85
+30310,message,PERSON,Margaret,0.85
+30310,message,PHONE_NUMBER,+33 6 14 63 03 16,0.4
+30311,message,CREDIT_CARD,5132 7531 1336 1483,1.0
+30312,message,PHONE_NUMBER,06 25 10 50 53,0.4
+30313,message,IBAN_CODE,FR18 3000 4419 9447 3118 4818 864,1.0
+30313,message,PERSON,Honoré Breton,0.85
+30314,message,PERSON,Samira,0.85
+30314,message,PHONE_NUMBER,+49 606 021 288,0.4
+30314,agent_notes,DATE_TIME,1992-07-31,0.85
+30315,message,PERSON,Thibaut,0.85
+30315,message,PHONE_NUMBER,+33 6 15 20 37 71,0.4
+30316,message,EMAIL_ADDRESS,emmanuelle.bègue@acme-corp.com,1.0
+30317,message,CREDIT_CARD,4970 0758 6470 3160,1.0
+30319,message,EMAIL_ADDRESS,alexandria.pineau@acme-corp.com,1.0
+30320,message,EMAIL_ADDRESS,luc.barbier@acme-corp.com,1.0
+30323,agent_notes,DATE_TIME,2000-11-16,0.85
+30326,message,CREDIT_CARD,4970 2852 7288 7790,1.0
+30326,message,PHONE_NUMBER,4970 2852 7288 7790,0.4
+30326,agent_notes,DATE_TIME,1997-12-17,0.85
+30327,message,PHONE_NUMBER,+33 6 52 97 51 61,0.4
+30328,message,EMAIL_ADDRESS,michelle.bouvier@acme-corp.com,1.0
+30329,message,EMAIL_ADDRESS,cindy.toussaint@acme-corp.com,1.0
+30329,agent_notes,DATE_TIME,1948-03-23,0.85
+30330,message,PHONE_NUMBER,+33 6 65 80 39 28,0.4
+30331,message,EMAIL_ADDRESS,alain.martineau@acme-corp.com,1.0
+30333,message,PHONE_NUMBER,+33 6 79 91 18 38,0.4
+30334,message,CREDIT_CARD,4539 1378 8482 8882,1.0
+30335,message,PERSON,Antoinette,0.85
+30337,message,IBAN_CODE,FR54 3000 4336 2191 5330 4404 648,1.0
+30337,message,PERSON,Stéphanie Vaillant,0.85
+30338,message,EMAIL_ADDRESS,fabienne.mertens@acme-corp.com,1.0
+30341,agent_notes,DATE_TIME,1981-04-10,0.85
+30342,message,EMAIL_ADDRESS,isaac.charrier@acme-corp.com,1.0
+30343,message,EMAIL_ADDRESS,fabrice.léonard@acme-corp.com,1.0
+30343,agent_notes,DATE_TIME,1981-06-30,0.85
+30344,message,IBAN_CODE,FR38 3000 4798 7939 5490 8783 518,1.0
+30344,message,PERSON,Margaux Janssen,0.85
+30347,message,PHONE_NUMBER,+33 6 77 74 96 90,0.4
+30347,agent_notes,DATE_TIME,1946-05-21,0.85
+30348,message,CREDIT_CARD,4539 8497 3681 8099,1.0
+30350,message,PHONE_NUMBER,+49631271026,0.4
+30351,message,EMAIL_ADDRESS,cédric.callens@acme-corp.com,1.0
+30353,message,PHONE_NUMBER,+49613152854,0.4
+30354,agent_notes,DATE_TIME,1978-05-07,0.85
+30355,message,PERSON,Maurice,0.85
+30355,message,PHONE_NUMBER,06.79.05.07.23,0.4
+30356,agent_notes,DATE_TIME,1946-08-31,0.85
+30357,message,EMAIL_ADDRESS,victoire.traore@acme-corp.com,1.0
+30359,message,PERSON,Yves,0.85
+30359,message,PHONE_NUMBER,+33 6 15 94 08 21,0.4
+30360,message,PERSON,Gonzalez,0.85
+30362,message,EMAIL_ADDRESS,maurice.blondel@acme-corp.com,1.0
+30363,message,PERSON,Giuseppe,0.85
+30365,message,CREDIT_CARD,5132 0808 6891 7123,1.0
+30366,message,EMAIL_ADDRESS,maria-luise.seip@acme-corp.com,1.0
+30368,message,EMAIL_ADDRESS,luka.lebrun@acme-corp.com,1.0
+30370,message,EMAIL_ADDRESS,julien.leclerc@acme-corp.com,1.0
+30372,message,IBAN_CODE,FR09 3000 4086 3777 0123 1058 758,1.0
+30372,message,CREDIT_CARD,3000 4086 3777 0123,1.0
+30372,message,PERSON,Aimée Faivre,0.85
+30374,message,PERSON,Lemonnier,0.85
+30376,message,PERSON,Yves,0.85
+30376,message,PHONE_NUMBER,+33 6 15 94 08 21,0.4
+30378,message,EMAIL_ADDRESS,antoine.ledoux@acme-corp.com,1.0
+30380,message,IBAN_CODE,FR69 3000 4542 3436 0955 8968 431,1.0
+30380,message,PERSON,Édith Martineau,0.85
+30381,message,EMAIL_ADDRESS,rené.bouillon@acme-corp.com,1.0
+30382,message,IBAN_CODE,FR16 3000 4620 1819 2974 4512 843,1.0
+30382,message,PERSON,Patrick Fernandez,0.85
+30382,agent_notes,DATE_TIME,2004-02-14,0.85
+30383,message,PHONE_NUMBER,+34650850165,0.4
+30383,agent_notes,DATE_TIME,1948-11-21,0.85
+30384,message,EMAIL_ADDRESS,dominique.bègue@acme-corp.com,1.0
+30385,message,EMAIL_ADDRESS,janine.cornet@acme-corp.com,1.0
+30386,message,IBAN_CODE,FR15 3000 4568 4268 3759 5727 867,1.0
+30386,message,PERSON,Mathilde Joubert,0.85
+30387,message,IBAN_CODE,FR74 3000 4415 7726 2362 9583 553,1.0
+30387,message,PERSON,Alexandrie Lemoine,0.85
+30388,message,PHONE_NUMBER,+33 6 60 53 84 44,0.4
+30389,message,IBAN_CODE,FR62 3000 4809 8818 2975 1737 889,1.0
+30389,message,PERSON,Marie Michaux,0.85
+30390,message,PERSON,Matthieu,0.85
+30390,message,PHONE_NUMBER,0033617099917,0.4
+30391,message,EMAIL_ADDRESS,cécile.dupuy@acme-corp.com,1.0
+30394,message,EMAIL_ADDRESS,nicole.gaspard@acme-corp.com,1.0
+30397,message,IBAN_CODE,FR32 3000 4029 8625 9228 1139 119,1.0
+30397,message,PERSON,Ignatz Jacobi Jäckel,0.85
+30398,message,PHONE_NUMBER,+33 6 12 23 62 31,0.4
+30398,agent_notes,DATE_TIME,1962-07-30,0.85
+30400,message,EMAIL_ADDRESS,jeanne.blin@acme-corp.com,1.0
+30401,message,LOCATION,Léger,0.85
+30404,message,LOCATION,Jolydan,0.85
+30407,message,EMAIL_ADDRESS,pauline.vallée@acme-corp.com,1.0
+30408,message,IBAN_CODE,FR47 3000 4297 8790 2451 3441 336,1.0
+30408,message,PERSON,Claire Poirier,0.85
+30408,agent_notes,DATE_TIME,2008-06-21,0.85
+30411,message,PERSON,Pierre,0.85
+30411,message,PHONE_NUMBER,+33 6 47 97 48 01,0.4
+30412,message,EMAIL_ADDRESS,alice.maréchal@acme-corp.com,1.0
+30413,message,PHONE_NUMBER,+33 6 72 87 43 15,0.4
+30415,message,EMAIL_ADDRESS,jacques.brunet@acme-corp.com,1.0
+30416,message,EMAIL_ADDRESS,kike.pedrero@acme-corp.com,1.0
+30417,message,IBAN_CODE,FR75 3000 4422 1550 3524 9052 331,1.0
+30419,message,PERSON,Matthias,0.85
+30419,message,PHONE_NUMBER,+49 608 466 845,0.4
+30420,message,LOCATION,François,0.85
+30420,message,PHONE_NUMBER,+33 6 25 12 07 34,0.4
+30421,message,EMAIL_ADDRESS,camille.rousseau@orange.fr,1.0
+30421,message,PERSON,Camille Rousseau,0.85
+30421,message,PHONE_NUMBER,+33 6 12 48 93 27,0.4
+30422,message,PERSON,Paul Bert,0.85
+30422,message,PERSON,Camille,0.85
+30422,agent_notes,DATE_TIME,1991-03-08,0.85
