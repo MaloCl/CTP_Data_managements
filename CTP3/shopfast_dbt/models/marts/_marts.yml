@@ -13,7 +13,7 @@ models:
         description: "Unique identifier of the order."
         data_tests: [unique, not_null]
       - name: net_revenue_eur
-        description: "TODO (Exercise 3): replace with the glossary term net_revenue using the doc() function"
+        description: "{{ doc('net_revenue') }}"
       # TODO: document the other columns
       - name: customer_id
         description: "Customer account that placed the order."
